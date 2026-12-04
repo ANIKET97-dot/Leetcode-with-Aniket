@@ -491,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0965-univalued-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/1971-find-if-path-exists-in-graph) |
@@ -511,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0215-kth-largest-element-in-an-array) |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -599,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0617-merge-two-binary-trees) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0965-univalued-binary-tree) |
@@ -668,6 +671,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/1971-find-if-path-exists-in-graph) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/ANIKET97-dot/Leetcode-with-Aniket/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
