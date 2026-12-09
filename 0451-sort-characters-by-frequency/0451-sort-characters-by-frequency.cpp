@@ -1,0 +1,28 @@
+class Solution {
+public:
+    string frequencySort(string s) {
+        map<char, int> mp;
+        for (auto ch : s){
+            mp[ch]++;
+        }
+
+        priority_queue<pair<int, char>> pq;
+
+        for (auto it : mp){
+            pq.push({it.second, it.first});
+        }
+
+        string ans = "";
+
+        while (!pq.empty()){
+            int frq = pq.top().first;
+            int ch = pq.top().second;
+            pq.pop();
+
+            for (int i = 0; i < frq; i++){
+                ans += ch;
+            }
+        }
+        return ans;
+    }
+};
