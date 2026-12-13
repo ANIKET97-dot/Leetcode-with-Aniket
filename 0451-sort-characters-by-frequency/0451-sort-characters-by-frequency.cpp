@@ -2,6 +2,7 @@ class Solution {
 public:
     string frequencySort(string s) {
         map<char, int> mp;
+
         for (auto ch : s){
             mp[ch]++;
         }
@@ -13,14 +14,13 @@ public:
         }
 
         string ans = "";
-
         while (!pq.empty()){
-            int frq = pq.top().first;
-            int ch = pq.top().second;
+            int freq = pq.top().first;
+            int cha = pq.top().second;
             pq.pop();
 
-            for (int i = 0; i < frq; i++){
-                ans += ch;
+            for (int i = 0; i < freq; i++){
+                ans += cha;
             }
         }
         return ans;
